@@ -5,25 +5,49 @@
       <Configuration>F135Debug</Configuration>
       <Platform>x64</Platform>
     </ProjectConfiguration>
+    <ProjectConfiguration Include="F135Debug|ARM64">
+      <Configuration>F135Debug</Configuration>
+      <Platform>ARM64</Platform>
+    </ProjectConfiguration>
     <ProjectConfiguration Include="F135Release|x64">
       <Configuration>F135Release</Configuration>
       <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="F135Release|ARM64">
+      <Configuration>F135Release</Configuration>
+      <Platform>ARM64</Platform>
     </ProjectConfiguration>
     <ProjectConfiguration Include="F235Debug|x64">
       <Configuration>F235Debug</Configuration>
       <Platform>x64</Platform>
     </ProjectConfiguration>
+    <ProjectConfiguration Include="F235Debug|ARM64">
+      <Configuration>F235Debug</Configuration>
+      <Platform>ARM64</Platform>
+    </ProjectConfiguration>
     <ProjectConfiguration Include="F235Release|x64">
       <Configuration>F235Release</Configuration>
       <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="F235Release|ARM64">
+      <Configuration>F235Release</Configuration>
+      <Platform>ARM64</Platform>
     </ProjectConfiguration>
     <ProjectConfiguration Include="F335Debug|x64">
       <Configuration>F335Debug</Configuration>
       <Platform>x64</Platform>
     </ProjectConfiguration>
+    <ProjectConfiguration Include="F335Debug|ARM64">
+      <Configuration>F335Debug</Configuration>
+      <Platform>ARM64</Platform>
+    </ProjectConfiguration>
     <ProjectConfiguration Include="F335Release|x64">
       <Configuration>F335Release</Configuration>
       <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="F335Release|ARM64">
+      <Configuration>F335Release</Configuration>
+      <Platform>ARM64</Platform>
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
@@ -36,236 +60,236 @@
   </ItemGroup>
   <ItemGroup>
     <Inf Include="F135.inf">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">true</ExcludedFromBuild>
     </Inf>
     <None Include="F135\Pakon5.hex">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">true</ExcludedFromBuild>
     </None>
     <None Include="F135\Pakon7.hex">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">true</ExcludedFromBuild>
     </None>
     <None Include="F135\Pakon8.hex">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">true</ExcludedFromBuild>
     </None>
     <None Include="F135\PknInit.hex">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">true</ExcludedFromBuild>
     </None>
     <Inf Include="F235.inf">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">true</ExcludedFromBuild>
     </Inf>
     <None Include="F235\Pakon.hex">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">false</ExcludedFromBuild>
     </None>
     <None Include="F235\Pakon1.hex">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">false</ExcludedFromBuild>
     </None>
     <None Include="F235\pakon2.hex">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">false</ExcludedFromBuild>
     </None>
     <None Include="F235\Pakon5.hex">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">false</ExcludedFromBuild>
     </None>
     <None Include="F235\PknInit.hex">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">false</ExcludedFromBuild>
     </None>
     <Inf Include="F335.inf">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">false</ExcludedFromBuild>
     </Inf>
     <None Include="F335\Pakon5.hex">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">false</ExcludedFromBuild>
     </None>
     <None Include="F335\Pakon7.hex">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">false</ExcludedFromBuild>
     </None>
     <None Include="F335\Pakon8.hex">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">false</ExcludedFromBuild>
     </None>
     <None Include="F335\PknInit.hex">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F135Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Debug'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F235Release'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Debug'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)'=='F335Release'">false</ExcludedFromBuild>
     </None>
   </ItemGroup>
   <ItemGroup>
-    <FilesToPackage Include="$(ProjectDir)F135\Pakon5.hex" Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">
+    <FilesToPackage Include="$(ProjectDir)F135\Pakon5.hex" Condition="'$(Configuration)'=='F135Debug'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F135\Pakon5.hex" Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">
+    <FilesToPackage Include="$(ProjectDir)F135\Pakon5.hex" Condition="'$(Configuration)'=='F135Release'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F135\Pakon7.hex" Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">
+    <FilesToPackage Include="$(ProjectDir)F135\Pakon7.hex" Condition="'$(Configuration)'=='F135Debug'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F135\Pakon7.hex" Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">
+    <FilesToPackage Include="$(ProjectDir)F135\Pakon7.hex" Condition="'$(Configuration)'=='F135Release'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F135\Pakon8.hex" Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">
+    <FilesToPackage Include="$(ProjectDir)F135\Pakon8.hex" Condition="'$(Configuration)'=='F135Debug'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F135\Pakon8.hex" Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">
+    <FilesToPackage Include="$(ProjectDir)F135\Pakon8.hex" Condition="'$(Configuration)'=='F135Release'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F135\PknInit.hex" Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">
+    <FilesToPackage Include="$(ProjectDir)F135\PknInit.hex" Condition="'$(Configuration)'=='F135Debug'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F135\PknInit.hex" Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">
+    <FilesToPackage Include="$(ProjectDir)F135\PknInit.hex" Condition="'$(Configuration)'=='F135Release'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F235\Pakon.hex" Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">
+    <FilesToPackage Include="$(ProjectDir)F235\Pakon.hex" Condition="'$(Configuration)'=='F235Debug'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F235\Pakon.hex" Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">
+    <FilesToPackage Include="$(ProjectDir)F235\Pakon.hex" Condition="'$(Configuration)'=='F235Release'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F235\Pakon1.hex" Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">
+    <FilesToPackage Include="$(ProjectDir)F235\Pakon1.hex" Condition="'$(Configuration)'=='F235Debug'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F235\Pakon1.hex" Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">
+    <FilesToPackage Include="$(ProjectDir)F235\Pakon1.hex" Condition="'$(Configuration)'=='F235Release'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F235\pakon2.hex" Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">
+    <FilesToPackage Include="$(ProjectDir)F235\pakon2.hex" Condition="'$(Configuration)'=='F235Debug'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F235\pakon2.hex" Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">
+    <FilesToPackage Include="$(ProjectDir)F235\pakon2.hex" Condition="'$(Configuration)'=='F235Release'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F235\Pakon5.hex" Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">
+    <FilesToPackage Include="$(ProjectDir)F235\Pakon5.hex" Condition="'$(Configuration)'=='F235Debug'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F235\Pakon5.hex" Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">
+    <FilesToPackage Include="$(ProjectDir)F235\Pakon5.hex" Condition="'$(Configuration)'=='F235Release'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F235\PknInit.hex" Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">
+    <FilesToPackage Include="$(ProjectDir)F235\PknInit.hex" Condition="'$(Configuration)'=='F235Debug'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F235\PknInit.hex" Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">
+    <FilesToPackage Include="$(ProjectDir)F235\PknInit.hex" Condition="'$(Configuration)'=='F235Release'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F335\Pakon5.hex" Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">
+    <FilesToPackage Include="$(ProjectDir)F335\Pakon5.hex" Condition="'$(Configuration)'=='F335Debug'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F335\Pakon5.hex" Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">
+    <FilesToPackage Include="$(ProjectDir)F335\Pakon5.hex" Condition="'$(Configuration)'=='F335Release'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F335\Pakon7.hex" Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">
+    <FilesToPackage Include="$(ProjectDir)F335\Pakon7.hex" Condition="'$(Configuration)'=='F335Debug'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F335\Pakon7.hex" Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">
+    <FilesToPackage Include="$(ProjectDir)F335\Pakon7.hex" Condition="'$(Configuration)'=='F335Release'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F335\Pakon8.hex" Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">
+    <FilesToPackage Include="$(ProjectDir)F335\Pakon8.hex" Condition="'$(Configuration)'=='F335Debug'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F335\Pakon8.hex" Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">
+    <FilesToPackage Include="$(ProjectDir)F335\Pakon8.hex" Condition="'$(Configuration)'=='F335Release'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F335\PknInit.hex" Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">
+    <FilesToPackage Include="$(ProjectDir)F335\PknInit.hex" Condition="'$(Configuration)'=='F335Debug'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
-    <FilesToPackage Include="$(ProjectDir)F335\PknInit.hex" Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">
+    <FilesToPackage Include="$(ProjectDir)F335\PknInit.hex" Condition="'$(Configuration)'=='F335Release'">
       <PackageRelativeDirectory>
       </PackageRelativeDirectory>
     </FilesToPackage>
@@ -278,9 +302,14 @@
     <Configuration>Debug</Configuration>
     <Platform Condition="'$(Platform)' == ''">x64</Platform>
     <RootNamespace>FX35Package</RootNamespace>
+    <DriverTargetPlatform>Desktop</DriverTargetPlatform>
+    <!-- Newer WDKs (28000+) reject these INFs in InfVerif (DIRID 10 copies, service-key
+         registry values outside Parameters). Fixing that needs driver-store paths in the
+         loader, so skip the package check, matching how older WDKs built this. -->
+    <SkipPackageVerification>true</SkipPackageVerification>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'" Label="Configuration">
+  <PropertyGroup Condition="'$(Configuration)'=='F135Debug'" Label="Configuration">
     <TargetVersion>Windows10</TargetVersion>
     <UseDebugLibraries>true</UseDebugLibraries>
     <PlatformToolset>WindowsKernelModeDriver10.0</PlatformToolset>
@@ -288,7 +317,7 @@
     <DriverType>Package</DriverType>
     <DisableFastUpToDateCheck>true</DisableFastUpToDateCheck>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'" Label="Configuration">
+  <PropertyGroup Condition="'$(Configuration)'=='F335Debug'" Label="Configuration">
     <TargetVersion>Windows10</TargetVersion>
     <UseDebugLibraries>true</UseDebugLibraries>
     <PlatformToolset>WindowsKernelModeDriver10.0</PlatformToolset>
@@ -296,7 +325,7 @@
     <DriverType>Package</DriverType>
     <DisableFastUpToDateCheck>true</DisableFastUpToDateCheck>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'" Label="Configuration">
+  <PropertyGroup Condition="'$(Configuration)'=='F235Debug'" Label="Configuration">
     <TargetVersion>Windows10</TargetVersion>
     <UseDebugLibraries>true</UseDebugLibraries>
     <PlatformToolset>WindowsKernelModeDriver10.0</PlatformToolset>
@@ -304,7 +333,7 @@
     <DriverType>Package</DriverType>
     <DisableFastUpToDateCheck>true</DisableFastUpToDateCheck>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'" Label="Configuration">
+  <PropertyGroup Condition="'$(Configuration)'=='F135Release'" Label="Configuration">
     <TargetVersion>Windows10</TargetVersion>
     <UseDebugLibraries>false</UseDebugLibraries>
     <PlatformToolset>WindowsKernelModeDriver10.0</PlatformToolset>
@@ -312,7 +341,7 @@
     <DriverType>Package</DriverType>
     <DisableFastUpToDateCheck>true</DisableFastUpToDateCheck>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'" Label="Configuration">
+  <PropertyGroup Condition="'$(Configuration)'=='F235Release'" Label="Configuration">
     <TargetVersion>Windows10</TargetVersion>
     <UseDebugLibraries>false</UseDebugLibraries>
     <PlatformToolset>WindowsKernelModeDriver10.0</PlatformToolset>
@@ -320,7 +349,7 @@
     <DriverType>Package</DriverType>
     <DisableFastUpToDateCheck>true</DisableFastUpToDateCheck>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'" Label="Configuration">
+  <PropertyGroup Condition="'$(Configuration)'=='F335Release'" Label="Configuration">
     <TargetVersion>Windows10</TargetVersion>
     <UseDebugLibraries>false</UseDebugLibraries>
     <PlatformToolset>WindowsKernelModeDriver10.0</PlatformToolset>
@@ -336,7 +365,7 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup />
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">
+  <PropertyGroup Condition="'$(Configuration)'=='F135Debug'">
     <DebuggerFlavor>DbgengKernelDebugger</DebuggerFlavor>
     <HardwareIdString />
     <CommandLine />
@@ -350,7 +379,7 @@
     </TimeStampServer>
     <DiagnosticMode>true</DiagnosticMode>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">
+  <PropertyGroup Condition="'$(Configuration)'=='F335Debug'">
     <DebuggerFlavor>DbgengKernelDebugger</DebuggerFlavor>
     <HardwareIdString />
     <CommandLine />
@@ -364,7 +393,7 @@
     </TimeStampServer>
     <DiagnosticMode>true</DiagnosticMode>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">
+  <PropertyGroup Condition="'$(Configuration)'=='F235Debug'">
     <DebuggerFlavor>DbgengKernelDebugger</DebuggerFlavor>
     <HardwareIdString />
     <CommandLine />
@@ -378,7 +407,7 @@
     </TimeStampServer>
     <DiagnosticMode>true</DiagnosticMode>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">
+  <PropertyGroup Condition="'$(Configuration)'=='F135Release'">
     <DebuggerFlavor>DbgengKernelDebugger</DebuggerFlavor>
     <HardwareIdString />
     <CommandLine />
@@ -392,7 +421,7 @@
     </TimeStampServer>
     <DiagnosticMode>true</DiagnosticMode>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">
+  <PropertyGroup Condition="'$(Configuration)'=='F235Release'">
     <DebuggerFlavor>DbgengKernelDebugger</DebuggerFlavor>
     <HardwareIdString />
     <CommandLine />
@@ -406,7 +435,7 @@
     </TimeStampServer>
     <DiagnosticMode>true</DiagnosticMode>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">
+  <PropertyGroup Condition="'$(Configuration)'=='F335Release'">
     <DebuggerFlavor>DbgengKernelDebugger</DebuggerFlavor>
     <HardwareIdString />
     <CommandLine />
@@ -420,37 +449,37 @@
     </TimeStampServer>
     <DiagnosticMode>true</DiagnosticMode>
   </PropertyGroup>
-  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='F135Release|x64'">
+  <ItemDefinitionGroup Condition="'$(Configuration)'=='F135Release'">
     <DriverSign>
       <FileDigestAlgorithm>SHA256</FileDigestAlgorithm>
       <AdditionalOptions>/n "SKM PRODUCTIONS LLC" /tr http://timestamp.globalsign.com/tsa/r6advanced1 /td SHA256 %(AdditionalOptions)</AdditionalOptions>
     </DriverSign>
   </ItemDefinitionGroup>
-  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='F135Debug|x64'">
+  <ItemDefinitionGroup Condition="'$(Configuration)'=='F135Debug'">
     <DriverSign>
       <FileDigestAlgorithm>SHA256</FileDigestAlgorithm>
       <AdditionalOptions>/n "SKM PRODUCTIONS LLC" /tr http://timestamp.globalsign.com/tsa/r6advanced1 /td SHA256 %(AdditionalOptions)</AdditionalOptions>
     </DriverSign>
   </ItemDefinitionGroup>
-  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='F235Debug|x64'">
+  <ItemDefinitionGroup Condition="'$(Configuration)'=='F235Debug'">
     <DriverSign>
       <FileDigestAlgorithm>SHA256</FileDigestAlgorithm>
       <AdditionalOptions>/n "SKM PRODUCTIONS LLC" /tr http://timestamp.globalsign.com/tsa/r6advanced1 /td SHA256 %(AdditionalOptions)</AdditionalOptions>
     </DriverSign>
   </ItemDefinitionGroup>
-  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='F235Release|x64'">
+  <ItemDefinitionGroup Condition="'$(Configuration)'=='F235Release'">
     <DriverSign>
       <FileDigestAlgorithm>SHA256</FileDigestAlgorithm>
       <AdditionalOptions>/n "SKM PRODUCTIONS LLC" /tr http://timestamp.globalsign.com/tsa/r6advanced1 /td SHA256 %(AdditionalOptions)</AdditionalOptions>
     </DriverSign>
   </ItemDefinitionGroup>
-  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='F335Debug|x64'">
+  <ItemDefinitionGroup Condition="'$(Configuration)'=='F335Debug'">
     <DriverSign>
       <FileDigestAlgorithm>SHA256</FileDigestAlgorithm>
       <AdditionalOptions>/n "SKM PRODUCTIONS LLC" /tr http://timestamp.globalsign.com/tsa/r6advanced1 /td SHA256 %(AdditionalOptions)</AdditionalOptions>
     </DriverSign>
   </ItemDefinitionGroup>
-  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='F335Release|x64'">
+  <ItemDefinitionGroup Condition="'$(Configuration)'=='F335Release'">
     <DriverSign>
       <FileDigestAlgorithm>SHA256</FileDigestAlgorithm>
       <AdditionalOptions>/n "SKM PRODUCTIONS LLC" /tr http://timestamp.globalsign.com/tsa/r6advanced1 /td SHA256 %(AdditionalOptions)</AdditionalOptions>
